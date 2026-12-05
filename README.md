@@ -77,5 +77,5 @@ handling feels like at scale, and how the tools behave in non-English
 
 ## Contact
 
-- Via GitHub only. (A developer X account, once created, will be linked
-  here — no other accounts are listed, by design.)
+- X: [@hirosuetko](https://x.com/hirosuetko)
+- Or via GitHub.
