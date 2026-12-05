@@ -4,17 +4,16 @@
 
 ## In one paragraph
 
-I am an enterprise IT architect (SAP infrastructure) in Japan. For the past
-year I have run my daily operations — family life management, residential
-real estate leasing, and a digital-products business — on a multi-agent AI
-setup built on Claude and Gemini Ultra, with scheduled monitoring, logged
-decisions, and human review before anything is sent or bought. My
-representative work is a rule-based condition-design toolkit for pet-friendly
-detached rentals, built from a real lease case and commercially released in
-Japan as a paid toolkit (the method is documented in English on GitHub). I want to bring the same production
-workflows to Grok Build and Grok Bot, evaluate them against my current stack,
-and give the team concrete, architecture-level feedback from real operational
-use, including Japanese-language operations.
+I am an enterprise IT infrastructure architect in Japan building
+deterministic multi-agent systems for real operational decisions —
+leasing, family operations, and digital product work — with Claude and
+Gemini Ultra as the execution layer. My pet-friendly rental condition
+engine turns a real ¥150,000 → ¥165,000 renewal (+10%) into a testable
+yield model: explicit constants, no hidden LLM math, human approval
+before any outbound action. I am applying to Grok for Builders to run
+the same workloads on Grok Build and Grok Bot and return structured,
+reproducible failure reports — especially for Japanese-language tool
+use, long-horizon state, and JSON schema stability.
 
 ---
 
@@ -59,22 +58,22 @@ Key design principles of this setup:
 
 ## Published work
 
-- **pet-friendly-rental-toolkit (this GitHub)** — English documentation of a
+- **[pet-friendly-rental-toolkit](https://github.com/hirosuetko/pet-friendly-rental-toolkit)** — English documentation of a
   rule-based condition-design method for pet-friendly detached rentals:
   design method, parameters, and prompt design, plus a working browser
-  simulator. (Link to repo once published.)
+  simulator and a runnable verification harness.
 - The underlying method is also commercially released in Japan as a paid
-  toolkit and book for individual landlords. In line with a strict
-  separation between my real-name developer activity and that business,
-  no product links or pen-name contacts are listed here.
+  toolkit and book for individual landlords.
 
 ## Why I am interested in Grok
 
-I already run production-like personal workflows on two AI platforms. I want to
-evaluate Grok Build and Grok Bot as a third execution layer for the same
-workflows — and feed back concrete, architecture-level findings from real
-operational use: where agent orchestration breaks, what context handling feels
-like at scale, and how the tools behave in non-English (Japanese) operations.
+I already run production-like personal workflows on two AI platforms, and
+I have had Grok Build and Grok Bot connected to my xAI account since
+November 2026. I want to evaluate them as a third execution layer for the
+same workflows — and feed back concrete, architecture-level findings from
+real operational use: where agent orchestration breaks, what context
+handling feels like at scale, and how the tools behave in non-English
+(Japanese) operations.
 
 ## Contact
 
