@@ -82,6 +82,12 @@ repository):
 
 ## Why Grok
 
+Context first: I am a Tesla owner (Model Y L) and a paying Grok user
+from before this program existed. I follow xAI's product line as a
+user, and when I consolidated my operation in November 2026, Grok
+Bot was my first choice for the whole stack, not one candidate among
+three.
+
 The short version, with dates:
 
 - **Nov 17–23, 2026 — consolidation.** I audited ~84 recurring jobs
