@@ -82,16 +82,35 @@ repository):
 
 ## Why Grok
 
-I have already run Grok Bot as the single write hub of a live
-operation, and I have the records of where that stopped working: the
-weekly shared pool (Bot, Grok app, and Cursor in one pool) is not
-sized for an always-on orchestrator, and when it binds, every
-dependent routine stops at once. Ultra's pool is 50 times the base
-tier. What I want to find out, and publish, is whether the same
-architecture survives at that size, where it binds next, and how
-Grok Build and Grok Bot handle the Japanese, state-heavy, multi-turn
-work my operation runs on. The full account is in
-`docs/grok-bot-operations-report.md` in the repository.
+The short version, with dates:
+
+- **Nov 17–23, 2026 — consolidation.** I audited ~84 recurring jobs
+  in my operation and compressed them into 15–20 Grok Bot routines,
+  to give execution a single owner.
+- **Nov 24–27, 2026 — live cutover.** Grok Bot ran as the sole
+  execution hub; Claude was restricted to reading and alerting,
+  Gemini to public research.
+- **Nov 27, 2026 — failover.** The weekly pool, shared across Grok
+  Bot, the Grok app, and Cursor (Premium tier: 4× the base pool),
+  ran dry under hub load. Because the hub held all write authority,
+  dependent routines stopped together. I failed the role over to
+  Claude the same day and let the paid tier lapse at renewal; access
+  continues through the current billing period, and I am still
+  running Grok against my frozen benchmark on it.
+
+Two honest qualifications. The run was short: hitting the ceiling in
+days is the finding, because a production operation cannot wait for
+a weekly reset. And the design error was partly mine: I centralized
+execution without the quota-aware fallback the design required. Both
+points are in the field report
+(`docs/grok-bot-operations-report.md` in the repository), along with
+the product feedback and the criteria under which Grok Bot returns
+to the hub role.
+
+What I am applying for is the re-run: the same architecture on
+Ultra-tier headroom (50× the base pool), with consumption logged per
+workload class, the results published either way, and Grok Build and
+the API scored on the same frozen benchmark the other models run.
 
 ## Contact
 
