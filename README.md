@@ -9,9 +9,10 @@ several months I have run my real operations (family logistics for a
 household of five, two rental houses, a small digital-products
 business) on a multi-agent AI system with 145 scheduled jobs. In
 November 2026 I put Grok Bot in the orchestrator seat of that system.
-It worked as an orchestrator and failed on economics: its weekly
-shared token pool ran dry under orchestrator load, so I moved the
-role to Claude and kept the records. I am applying to Grok for
+It worked as an orchestrator and failed on economics: the fleet
+reached 97.6% of its weekly shared token pool within days, so I
+paused it in a controlled handover, moved the role to Claude, and
+kept the records. I am applying to Grok for
 Builders to re-run the same architecture on Ultra and publish what
 the larger pool changes.
 
@@ -96,17 +97,19 @@ The short version, with dates:
 - **Nov 24–27, 2026 — live cutover.** Grok Bot ran as the sole
   execution hub; Claude was restricted to reading and alerting,
   Gemini to public research.
-- **Nov 27, 2026 — failover.** The weekly pool, shared across Grok
-  Bot, the Grok app, and Cursor (Premium tier: 4× the base pool),
-  ran dry under hub load. Because the hub held all write authority,
-  dependent routines stopped together. I failed the role over to
-  Claude the same day and let the paid tier lapse at renewal; access
+- **Nov 27, 2026 — failover.** At 97.6% of the weekly pool, shared
+  across Grok Bot, the Grok app, and Cursor (Premium tier: 4× the
+  base pool), I paused the fleet myself rather than let it stop
+  mid-write: because the hub held all write authority, an
+  uncontrolled stop would have taken every dependent routine down
+  together. I failed the role over to Claude the same day and let
+  the paid tier lapse at renewal; access
   continues through the current billing period, and I am still
   running Grok against my frozen benchmark on it.
 
-Two honest qualifications. The run was short: hitting the ceiling in
-days is the finding, because a production operation cannot wait for
-a weekly reset. And the design error was partly mine: I centralized
+Two honest qualifications. The run was short: reaching 97.6% of the
+ceiling within days is the finding, because a production operation
+cannot wait for a weekly reset. And the design error was partly mine: I centralized
 execution without the quota-aware fallback the design required. Both
 points are in the field report
 (`docs/grok-bot-operations-report.md` in the repository), along with
